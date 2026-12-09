@@ -1,0 +1,22 @@
+﻿# Virtual environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.class
+
+# Database & exported board reports
+db/*
+!db/.gitkeep
+out/*
+!out/.gitkeep
+*.sqlite3
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
